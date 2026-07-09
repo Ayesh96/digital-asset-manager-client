@@ -1,0 +1,25 @@
+# Node modules
+node_modules/
+
+# Build outputs
+dist/
+build/
+out/
+
+# Drizzle migrations
+migrations/
+
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Secrets / credentials — never commit
+firebase-service-account.json
+*.pem
+*.key
+*.p12
+
+# OS / editor
+.DS_Store
